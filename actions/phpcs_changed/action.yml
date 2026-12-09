@@ -48,6 +48,6 @@ runs:
     - name: Run phpcs on changed code
       shell: bash
       run: |
-        sudo cp -f ${{ env.ACTION_PATH }}/phpcs-changeset-check.sh .
+        cp -f ${{ env.ACTION_PATH }}/phpcs-changeset-check.sh .
         chmod 700 phpcs-changeset-check.sh
         ./phpcs-changeset-check.sh origin/${{ github.base_ref }}
